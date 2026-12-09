@@ -1,3 +1,3 @@
 
 .NET
-sanket kisan katkar hii; iam from akluj 
+sanket kisan katkar  
