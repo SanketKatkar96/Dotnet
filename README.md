@@ -1,4 +1,4 @@
 
 .NET
  
-  Sanket kisan katkar  iam sakasvkanvjvasniodnfsdklvjsdjvlkzclkjazcalckjsdjclsdcnklsdj kj lasnahsoofwuhehvowvwefwenfjeciadjcihc  
+  Sanket kisan katkar  iam sakasvkanvjvasniodnfsdklvjsdjvlkzclkjazcalckjsdjclsdcnklsdj kj  
